@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FANGSWAY</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Grechen+Fuemen&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="img/hayato_feio-removebg-preview.png">
+
+</head>
+<body>
+    
+
+<header>
+        <ul class="marcow">
+            <li id="logo"> <a href="https://kiki150510.github.io/FANGSWAY/"><img src="img/fangsway.jpg" alt="" width=400px;ZZ height=120px;></li>
+        </a> </ul>
+    </header>
+
+    <div id="new">Nova coleção</div>
+    <div id="Presas">Presas & Sombras</div>
+    <div id="breve">Em breve</div>
+    <div id="off"> 30% off apenas nas primeiras 12h</div>
+
+
+    <div class="timer-container">
+        <h1>Tempo restante</h1>
+        <div class="countdown">
+            <div class="time-box">
+                <span class="number" id="hours">12</span>
+                <span class="label">Horas</span>
+            </div>
+            <div class="time-box">
+                <span class="number" id="minutes">00</span>
+                <span class="label">Minutos</span>
+            </div>
+            <div class="time-box">
+                <span class="number" id="seconds">00</span>
+                <span class="label">Segundos</span>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Set total duration in seconds (12 hours = 12 * 60 * 60)
+        let totalSeconds = 12 * 60 * 60;
+
+        const hoursElement = document.getElementById('hours');
+        const minutesElement = document.getElementById('minutes');
+        const secondsElement = document.getElementById('seconds');
+
+        function updateTimer() {
+            if (totalSeconds <= 0) {
+                clearInterval(timerInterval);
+                hoursElement.textContent = "00";
+                minutesElement.textContent = "00";
+                secondsElement.textContent = "00";
+                return;
+            }
+
+            totalSeconds--;
+
+            const hrs = Math.floor(totalSeconds / 3600);
+            const mins = Math.floor((totalSeconds % 3600) / 60);
+            const secs = totalSeconds % 60;
+
+            hoursElement.textContent = String(hrs).padStart(2, '0');
+            minutesElement.textContent = String(mins).padStart(2, '0');
+            secondsElement.textContent = String(secs).padStart(2, '0');
+        }
+
+        // Run the timer every 1 second
+        const timerInterval = setInterval(updateTimer, 1000);
+    </script>
+
+    <img id="saia" src="img/saialanding.png" alt="">
+
+    <div id="subtitulo"> Peça exclusiva da nossa nova coleção</div>
+
+<br><br>
+
+<section class="reviews-container">
+    <div class="reviews-header">
+      <h2>O que dizem nossos clientes:
+        
+      </h2>
+    </div>
+
+    <div class="reviews-grid">
+      
+      <div class="review-card">
+        <div>
+          <div class="stars">★★★★★</div>
+          <h3 class="review-title">"Finalmente achei uma loja que entende meu estilo e cabe no meu bolso!"</h3>
+          <p class="review-text">Estava cansadíssima das mesmas roupas de sempre nos shoppings. Comprei duas calças e um coturno na loja e a qualidade é surreal. O caimento ficou perfeito e chegou bem antes do prazo. Com certeza virei cliente fiel!</p>
+        </div>
+        <div class="review-author">— Fernanda M., São Paulo - SP</div>
+      </div>
+
+      <div class="review-card">
+        <div>
+          <div class="stars">★★★★★</div>
+          <h3 class="review-title">"Estilo único e entrega super rápida"</h3>
+          <p class="review-text">Minha maior preocupação ao comprar roupa alternativa pela internet era o tecido ser fraco, mas me surpreendi positivamente. A camiseta que comprei tem uma malha pesada incrível e a estampa não desbota na lavagem. Recomendo demais!</p>
+        </div>
+        <div class="review-author">— Lucas A., Curitiba - PR</div>
+      </div>
+
+      <div class="review-card">
+        <div>
+          <div class="stars">★★★★★</div>
+          <h3 class="review-title">"Atendimento impecável e peças exclusivas"</h3>
+          <p class="review-text">Tive uma dúvida sobre a tabela de medidas antes de fechar o pedido e o suporte me ajudou pelo WhatsApp em minutos! Quando a caixa chegou, o perfume do pacote e o cuidado no embalo me ganharam de vez. Roupas lindas e cheias de atitude.</p>
+        </div>
+        <div class="review-author">— Beatriz S., Belo Horizonte - MG</div>
+      </div>
+
+      <div class="review-card">
+        <div>
+          <div class="stars">★★★★★</div>
+          <h3 class="review-title">"O caimento é surreal!"</h3>
+          <p class="review-text">Achar roupa com pegada gótica/dark que realmente sirva bem costumava ser um desafio. Os cortes dessa loja são muito bem pensados e vestem super bem. O casaco que comprei virou meu xodó do inverno.</p>
+        </div>
+        <div class="review-author">— Gabriel T., Porto Alegre - RS</div>
+      </div>
+    </div>
+  </section>
+  <div id="maty">FAÇA PARTE DA NOSSA MATILHA! </div>
+ <a href="https://kiki150510.github.io/FANGSWAY/"><button id="clique">CLIQUE AQUI PARA COMPRAR AGORA</button></a>
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <footer id="footer">
+
+        <div class="footer-top">
+
+            <div class="footer-brand">
+                <h2>FANGSWAY</h2>
+                <p id="branco">
+                    Moda alternativa independente para quem transforma atitude em estilo.
+                    Peças exclusivas, produção limitada e identidade sem padrões.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Navegação</h3>
+
+                <a href="index.html">Início</a>
+                <a href="login.html">Login</a>
+                <a href="contact.html">Contato</a>
+            </div>
+
+            <div class="footer-help">
+                <h3>Suporte</h3>
+
+                <a href="index.html">Trocas e Devoluções</a>
+                <a href="index.html">Envios</a>
+                <a href="index.html">Perguntas Frequentes</a>
+                <a href="index.html">Política de Privacidade</a>
+            </div>
+
+            <div class="footer-news">
+                <h3>Entre na Matilha</h3>
+
+                <p>
+                    Receba lançamentos, descontos e coleções limitadas.
+                </p>
+
+                <form>
+                    <input type="email" placeholder="Seu e-mail">
+                    <button>Entrar</button>
+                </form>
+            </div>
+
+        </div>
+
+        <div class="footer-middle">
+
+            <div class="line"></div>
+
+            <span>⚔</span>
+
+            <div class="line"></div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 FANGSWAY — Independente • Alternativa • Sem Regras
+            </p>
+        </div>
+
+    </footer>
+</body>
+
+</html>
